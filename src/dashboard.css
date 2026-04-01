@@ -1,0 +1,21 @@
+.dashboard-layout {
+  display: flex;
+  gap: 24px;
+  width: 100%;
+}
+.dashboard-content {
+  flex: 1;
+  min-width: 0;
+}
+.dashboard-sidebar {
+  width: 350px;
+  flex-shrink: 0;
+}
+@media (max-width: 1000px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+  .dashboard-sidebar {
+    width: 100%;
+  }
+}
